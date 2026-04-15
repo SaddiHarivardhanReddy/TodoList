@@ -1,0 +1,31 @@
+.add{
+    background-color: rgb(0, 0, 0);
+    border-radius: 2px;
+    color: white ;
+    border: none;
+    width: 50px;
+    height: 22px;
+    margin: 2px;
+
+}
+.table{     
+    /* background-color: rgb(172, 193, 98); */
+    display: flex;
+    justify-content: center;
+    margin: 1px;
+   
+}
+.container{
+    background-color:rgb(172, 193, 98);
+    width: 500px;
+    margin-left: 500px;
+    border: 2px solid black;
+    padding-bottom: 10px;
+}
+.h1{
+    text-align: center;
+}
+.container2{
+     text-align: center;
+
+}
